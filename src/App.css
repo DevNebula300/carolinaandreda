@@ -433,3 +433,91 @@
   .mood-grid { columns: 1; }
   .hero__title { font-size: 2.4rem; }
 }
+
+/* ─── Password Gate ──────────────────────────────── */
+.password-gate {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    180deg,
+    #f5ebe6 0%,
+    #e8d8d2 25%,
+    #d4cdc4 50%,
+    #e5ddd6 75%,
+    #f2e9e4 100%
+  );
+  padding: 2rem;
+}
+.password-gate__inner {
+  text-align: center;
+  max-width: 340px;
+}
+.password-gate__icon {
+  width: 34px;
+  height: auto;
+  margin: 0 auto 0.3rem;
+  display: block;
+  object-fit: contain;
+  filter: invert(1) brightness(0.35) opacity(0.8);
+}
+.password-gate__title {
+  font-family: 'Antic Didone', Georgia, serif;
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: rgba(100, 92, 86, 0.9);
+  margin-bottom: 0.9rem;
+}
+.password-gate__form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.password-gate__input-wrap {
+  display: flex;
+  align-items: stretch;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.password-gate__input {
+  flex: 1;
+  font-family: 'Antic Didone', Georgia, serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  padding: 0.9rem 1.25rem;
+  border: none;
+  background: transparent;
+  color: rgba(80, 75, 70, 0.95);
+  outline: none;
+}
+.password-gate__input::placeholder {
+  color: rgba(140, 132, 125, 0.9);
+}
+.password-gate__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1rem;
+  background: rgba(0, 0, 0, 0.06);
+  border: none;
+  border-left: 1px solid rgba(0, 0, 0, 0.08);
+  color: rgba(60, 55, 50, 0.8);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.password-gate__btn:hover {
+  background: rgba(0, 0, 0, 0.1);
+  color: #333;
+}
+.password-gate__error {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.8rem;
+  color: #b55252;
+  margin-top: 0.25rem;
+}
